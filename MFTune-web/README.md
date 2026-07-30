@@ -140,7 +140,7 @@ sudo bash run_httpd.sh
 
 ---
 
-## Reproducing MFTune and Other Tuners[README.md](../MFTune-db/README.md)
+## Reproducing MFTune and Other Tuners
 
 The commands above reproduce MFTune for the web-server systems. In the provided
 shell scripts, MFTune is configured as the `ga` method with multi-fidelity
