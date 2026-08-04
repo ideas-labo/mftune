@@ -1,6 +1,6 @@
 # Less is More: Tuning Configurable Systems with Imperfect Fidelity
 
-This repository contains the full implementation of MFTune, a multi-fidelity configuration tuning framework evaluated across diverse real-world software systems. The repository includes all system controllers, fidelity generators, tuning algorithms, experimental data, and analysis scripts used in the paper.
+>Configuration tuning is essential for optimizing the performance of highly configurable systems, e.g., throughput or runtime, under a given environment. Yet, this is a challenging process as there can be many options to tune, and configuration measurement is often highly expensive. In this paper, we demonstrate the phenomenon of ``less can be more'': system configuration tuning can be greatly improved with much superior budget utilization by partially tuning under the imperfect-fidelity---an environment that is similar, but cheaper to measure, compared with the concerned perfect-fidelity of environment under which the system should be tuned. We codify a conceptual framework of fidelity for configurable systems, drawing on which allows us to propose MFTune, a tuner that proactively explores in the space of $>10^4$ possible imperfect-fidelity settings to approximate a useful one, which strikes for the wideness of tuning. This creates high-quality seeds for the perfect-fidelity, which in turn ensures the tuning depth. Experiment results against $10$ state-of-the-art tuners, obtained from running diverse real-world systems for $19$ months $24 \times 7$, show that MFTune performs considerably better on $83.33$\% cases with up to $19.34\%$  improvement while achieving hours of budget saving in general. 
 
 
 ## Subject Systems
@@ -46,7 +46,17 @@ Each module provides detailed setup and usage instructions:
 - DataEval/[README.md](https://github.com/Anonymous-MFTune/MFTune/tree/main/DataEval)  
 
 ## Citation
-
+```text
+@misc{ye2026moretuningconfigurablesystems,
+      title={Less Is More: Tuning Configurable Systems with Imperfect Fidelity}, 
+      author={Yulong Ye and Miqing Li and Tao Chen},
+      year={2026},
+      eprint={2608.00759},
+      archivePrefix={arXiv},
+      primaryClass={cs.SE},
+      url={https://arxiv.org/abs/2608.00759}, 
+}
+```
 
 ## License
 
